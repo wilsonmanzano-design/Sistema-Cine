@@ -30,7 +30,9 @@ public class SistemaCine
             
             switch (opcion) {
                 case 1:
-                    //mostrar cartelera
+                    limpiarPantalla();
+                    mostrarCartelera(peliculas, salas);
+                    esperar(sc);
                     break;
                 case 2:
                     //ver mapa de asientos
@@ -90,6 +92,15 @@ public class SistemaCine
         System.out.print("seleccione una opcion ");
     }
     
+    public static void mostrarCartelera(String[] cartelera, int[] salas)
+    {
+        for(int i = 0; i < cartelera.length; i++)
+        {
+            System.out.printf("%12s","sala " + salas[i] + " " + cartelera[i]);
+            System.out.println("");
+        }
+    }
+
     public static void limpiarPantalla() 
     {
         System.out.print("\033[H\033[2J");
