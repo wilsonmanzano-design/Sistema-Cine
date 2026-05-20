@@ -21,6 +21,14 @@ public class SistemaCine
         inicializar(sala2);
         inicializar(sala3);
 
+        int opcion;
+        do 
+        {
+            limpiarPantalla();
+            menuPrincipal();
+            opcion = validarNumero(sc);
+            
+        } while (opcion != 6);
     }
     
     public static void inicializar (String[][] matrizSala)
@@ -45,6 +53,19 @@ public class SistemaCine
         }
     }
 
+    public static void menuPrincipal()
+    {
+        System.out.println("CINE ISER");
+        System.out.println("MENU PRINCIPAL");
+        System.out.println("1. mostrar cartelera");
+        System.out.println("2. ver mapa de asientos");
+        System.out.println("3. reservar asiento");
+        System.out.println("4. informacion de caja");
+        System.out.println("5. modificar cartelera");
+        System.out.println("6. salir del sistema");
+        System.out.print("seleccione una opcion ");
+    }
+    
     public static void limpiarPantalla() 
     {
         System.out.print("\033[H\033[2J");
