@@ -21,6 +21,10 @@ public class SistemaCine
         inicializar(sala2);
         inicializar(sala3);
 
+        System.out.print("ingrese un numero: ");
+        int prueba = validarNumero(sc);
+
+        System.out.println(prueba);
         
     }
     
@@ -41,7 +45,7 @@ public class SistemaCine
             } 
             catch (NumberFormatException e) 
             {
-                System.out.println("valor invalido, ingrese de nuevo");
+                System.out.println("valor invalido, ingrese de nuevo: ");
             }
         }
         
