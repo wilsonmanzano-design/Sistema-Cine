@@ -32,4 +32,18 @@ public class SistemaCine
         }
     }
 
+    public static int validarNumero(Scanner sc)
+    {
+        while (true) {
+            try 
+            {
+            return Integer.parseInt(sc.nextLine());
+            } 
+            catch (NumberFormatException e) 
+            {
+                System.out.println("valor invalido, ingrese de nuevo");
+            }
+        }
+        
+    }
 }
