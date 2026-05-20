@@ -16,7 +16,20 @@ public class SistemaCine
         String[][] sala3 = new String[3][2];
 
         double[] totalVentas = new double[salas.length];
+
+        inicializar(sala1);
+        inicializar(sala2);
+        inicializar(sala3);
+
         
     }
     
+    public static void inicializar (String[][] matrizSala)
+    {
+        for (int i = 0; i < matrizSala.length;i++)
+        {
+            Arrays.fill(matrizSala[i], "L");
+        }
+    }
+
 }
