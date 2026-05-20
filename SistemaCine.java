@@ -43,6 +43,18 @@ public class SistemaCine
                 System.out.println("valor invalido, ingrese de nuevo: ");
             }
         }
-        
     }
+
+    public static void limpiarPantalla() 
+    {
+        System.out.print("\033[H\033[2J");
+        System.out.flush();
+    }
+
+    public static void esperar(Scanner sc) 
+    {
+        System.out.println("presione enter para continuar...");
+        sc.nextLine();
+    }
+
 }
