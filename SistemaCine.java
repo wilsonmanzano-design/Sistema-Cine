@@ -28,6 +28,30 @@ public class SistemaCine
             menuPrincipal();
             opcion = validarNumero(sc);
             
+            switch (opcion) {
+                case 1:
+                    //mostrar cartelera
+                    break;
+                case 2:
+                    //ver mapa de asientos
+                    break;
+                case 3:
+                    //reservar asiento
+                    break;
+                case 4:
+                    //informacion de caja
+                    break;
+                case 5:
+                    //modificar cartelera
+                    break;
+                case 6:
+                    System.out.println("saliendo ");
+                    break;
+                default:
+                    System.out.println("opcion no valida");
+                    esperar(sc);
+                    break;
+            }
         } while (opcion != 6);
     }
     
