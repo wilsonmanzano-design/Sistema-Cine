@@ -36,6 +36,9 @@ public class SistemaCine
                     break;
                 case 2:
                     //ver mapa de asientos
+                    System.out.print("ingrese el numero de la sala: ");
+                    int numSala = validarNumero(sc);
+
                     break;
                 case 3:
                     //reservar asiento
@@ -101,6 +104,34 @@ public class SistemaCine
         }
     }
 
+    public static void imprimirSalas(String[][] sala)
+    {
+        System.out.printf("%12s","");
+        for(int i = 0; i < sala[0].length; i++)
+        {
+            System.out.printf("%12s","C" + (i+1));
+        }
+        
+        System.out.println();
+        for(int i = 0; i < sala.length;i++)
+        {
+            System.out.printf("%12s","F" + (i+1) + " ");
+            for (int j = 0; j < sala[i].length; j++)
+            {
+                System.out.printf("%12s", sala[i][j]);
+            }
+            System.out.println();
+        }
+        System.out.println();
+        System.out.println("F: fila - C: columna");
+    }
+
+    public static void mapaAsientos(int[] salas, String[][] sala1, String[][] sala2, String[][] sala3)
+    {
+
+    }
+
+    
     public static void limpiarPantalla() 
     {
         System.out.print("\033[H\033[2J");
