@@ -38,7 +38,7 @@ public class SistemaCine
                     //ver mapa de asientos
                     System.out.print("ingrese el numero de la sala: ");
                     int numSala = validarNumero(sc);
-
+                    mapaAsientos(peliculas, numSala, sala1, sala2, sala3);
                     break;
                 case 3:
                     //reservar asiento
@@ -147,7 +147,6 @@ public class SistemaCine
         }
     }
 
-    
     public static void limpiarPantalla() 
     {
         System.out.print("\033[H\033[2J");
