@@ -35,10 +35,11 @@ public class SistemaCine
                     esperar(sc);
                     break;
                 case 2:
-                    //ver mapa de asientos
+                    limpiarPantalla();
                     System.out.print("ingrese el numero de la sala: ");
                     int numSala = validarNumero(sc);
                     mapaAsientos(peliculas, numSala, sala1, sala2, sala3);
+                    esperar(sc);
                     break;
                 case 3:
                     //reservar asiento
@@ -139,7 +140,7 @@ public class SistemaCine
                 imprimirSalas(sala2);
             case 2:
                 System.out.println("pelicula: " + cartelera[numSala]);
-                imprimirSalas(sala2);
+                imprimirSalas(sala3);
                 break;
             default:
                 System.out.println("sala no existente");
