@@ -35,7 +35,11 @@ public class SistemaCine
                     esperar(sc);
                     break;
                 case 2:
-                    //ver mapa de asientos
+                    limpiarPantalla();
+                    System.out.print("ingrese el numero de la sala: ");
+                    int numSala = validarNumero(sc);
+                    mapaAsientos(peliculas, numSala, sala1, sala2, sala3);
+                    esperar(sc);
                     break;
                 case 3:
                     //reservar asiento
@@ -98,6 +102,49 @@ public class SistemaCine
         {
             System.out.printf("%12s","sala " + salas[i] + " " + cartelera[i]);
             System.out.println("");
+        }
+    }
+
+    public static void imprimirSalas(String[][] sala)
+    {
+        System.out.printf("%12s","");
+        for(int i = 0; i < sala[0].length; i++)
+        {
+            System.out.printf("%12s","C" + (i+1));
+        }
+        
+        System.out.println();
+        for(int i = 0; i < sala.length;i++)
+        {
+            System.out.printf("%12s","F" + (i+1) + " ");
+            for (int j = 0; j < sala[i].length; j++)
+            {
+                System.out.printf("%12s", sala[i][j]);
+            }
+            System.out.println();
+        }
+        System.out.println();
+        System.out.println("F: fila - C: columna");
+    }
+
+    public static void mapaAsientos(String[] cartelera, int numSala, String[][] sala1, String[][] sala2, String[][] sala3)
+    {
+        numSala--;
+        switch (numSala) {
+            case 0:
+                System.out.println("pelicula: " + cartelera[numSala]);
+                imprimirSalas(sala1);
+                break;
+            case 1:
+                System.out.println("pelicula: " + cartelera[numSala]);
+                imprimirSalas(sala2);
+            case 2:
+                System.out.println("pelicula: " + cartelera[numSala]);
+                imprimirSalas(sala3);
+                break;
+            default:
+                System.out.println("sala no existente");
+                break;
         }
     }
 
