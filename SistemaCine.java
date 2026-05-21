@@ -126,9 +126,25 @@ public class SistemaCine
         System.out.println("F: fila - C: columna");
     }
 
-    public static void mapaAsientos(int[] salas, String[][] sala1, String[][] sala2, String[][] sala3)
+    public static void mapaAsientos(String[] cartelera, int numSala, String[][] sala1, String[][] sala2, String[][] sala3)
     {
-
+        numSala--;
+        switch (numSala) {
+            case 0:
+                System.out.println("pelicula: " + cartelera[numSala]);
+                imprimirSalas(sala1);
+                break;
+            case 1:
+                System.out.println("pelicula: " + cartelera[numSala]);
+                imprimirSalas(sala2);
+            case 2:
+                System.out.println("pelicula: " + cartelera[numSala]);
+                imprimirSalas(sala2);
+                break;
+            default:
+                System.out.println("sala no existente");
+                break;
+        }
     }
 
     
